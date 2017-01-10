@@ -47,6 +47,8 @@ EXIT: closes the application (duh)
 
 WHOAMI: shows what user you're accessing the terminal with
 
+SU: gives you super-user access! (access to the root)
+
 (r w x, read write execute)
  ---   ---        ---
 owner group nobody/everybody
