@@ -1,0 +1,67 @@
+# VMWare
+
+1. -Open a virtual machine
+2. -Navigate to thumbdrive
+3. -Open folder
+4. -Android x86 5
+
+### DEFAULT:
+
+244
+1
+100
+Auto
+NAT
+Present
+Auto Detect
+Present
+Auto Detect
+
+(to change memory stats, machine has to be powered off)
+
+Click; I COPIED IT
+
+OK, OK
+
+Android is booting...
+
+(once booted, release mouse with CTRL + ALT)
+
+-------------------------------------------
+
+TERMINAL EMULATOR:
+
+TOP: lists all processes
+
+CTRL + C: exits back to default // break command
+
+LS: shows a list of the current directory
+
+LS -l: shows what kind of file it is and its permissions
+
+CD: Change Directory
+
+HISTORY: all the commands that you've used
+
+EXIT: closes the application (duh)
+
+(r w x, read write execute)
+ ---   ---        ---
+owner group nobody/everybody
+
+-rw-	r--	r--
+root    root	anyone/none
+
+ root	 root
+owner   group
+
+
+------------------------------------------
+
+DEV TOOLS:
+
+Bad Behavior: Randomity testing
+
+Developer Options: Used for data and testing
+
+
