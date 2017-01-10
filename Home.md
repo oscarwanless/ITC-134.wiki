@@ -1,12 +1,12 @@
-Welcome to the ITC-134 wiki!
+**Welcome to the ITC-134 wiki!**
 
-Operating Systems:
+#Operating Systems:
 
-Parts of an OS
+##Parts of an OS
 
-# Filesystem - USB, CDrom, USB, Network
-# Processes - CPU -> Kernel
-# Permissions - Where you can/can't read and write
-# Network - Network Interface Card, Bluetooth
-# Resources - CPU/Memory/Disk
-Abstractions
+### Filesystem - USB, CDrom, USB, Network
+### Processes - CPU -> Kernel
+### Permissions - Where you can/can't read and write
+### Network - Network Interface Card, Bluetooth
+### Resources - CPU/Memory/Disk
+
