@@ -70,6 +70,29 @@ Developer Options: Used for data and testing
 
 Package Browser: Shows everything installed
 
+-------------------------------------------
+
+WINDOWS COMMAND PROMPT:
+
+TASKMGR: opens the task manager
+
+DIR: Shows a directory of all the folders
+
+HELP: shows a list of available commands
+
+HELP DIR: shows a list of commands specifically for the command 'dir'
+
+CTRL + C: resets
+
+CD: Change Directory
+
+.. : Move up a directory/folder
+
+ECHO: outputs a string that is followed etc: "echo "Hello World"" -- Hello World
+
+
+
+
 
 
 
