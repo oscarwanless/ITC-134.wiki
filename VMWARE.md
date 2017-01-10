@@ -53,8 +53,8 @@ SU: gives you super-user access! (access to the root)
  ---   ---        ---
 owner group nobody/everybody
 
--rw-	r--	r--
-root    root	anyone/none
+`-rw-	r--	r--`
+`root    root	anyone/none`
 
  root	 root
 owner   group
