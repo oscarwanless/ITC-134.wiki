@@ -23,13 +23,13 @@ Click; I COPIED IT
 
 OK, OK
 
-Android is booting...
+Android is booting... (if blackscreen occurs, increase memory at default page when VM is powered off)
 
 (once booted, release mouse with CTRL + ALT)
 
 -------------------------------------------
 
-TERMINAL EMULATOR:
+### TERMINAL EMULATOR:
 
 TOP: lists all processes
 
@@ -45,6 +45,8 @@ HISTORY: all the commands that you've used
 
 EXIT: closes the application (duh)
 
+WHOAMI: shows what user you're accessing the terminal with
+
 (r w x, read write execute)
  ---   ---        ---
 owner group nobody/everybody
@@ -58,10 +60,14 @@ owner   group
 
 ------------------------------------------
 
-DEV TOOLS:
+### DEV TOOLS:
 
 Bad Behavior: Randomity testing
 
 Developer Options: Used for data and testing
+
+Package Browser: Shows everything installed
+
+
 
 
