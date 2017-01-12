@@ -4,9 +4,9 @@
 
 ##Parts of an OS
 
-### Filesystem - USB, CDrom, USB, Network
-### Processes - CPU -> Kernel
-### Permissions - Where you can/can't read and write
-### Network - Network Interface Card, Bluetooth
-### Resources - CPU/Memory/Disk
+### [[Filesystem]] - USB, CDrom, USB, Network
+### [[Processes]] - CPU -> Kernel
+### [[Permissions]] - Where you can/can't read and write
+### [[Network]] - Network Interface Card, Bluetooth
+### [[Resources]] - CPU/Memory/Disk
 
