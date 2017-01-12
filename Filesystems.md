@@ -31,11 +31,11 @@ Libraries allow applications to talk to the OS
 
 Structure of computer
 
--> Motherboard 
--> Hardware (CPU, Memory, Graphics) 
--> Operating System (OSx, Windows, Linux) 
-   (DLL's and Library talk to the OS)
--> Applications (Chrome, Word, Minesweeper)
+-> Motherboard  
+-> Hardware (CPU, Memory, Graphics)  
+-> Operating System (OSx, Windows, Linux)  
+   (DLL's and Library talk to the OS)  
+-> Applications (Chrome, Word, Minesweeper)  
 
 
 DLL: Dynamic Linking Library (translation mechanism for programs and the OS)
