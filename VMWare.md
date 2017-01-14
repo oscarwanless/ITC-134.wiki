@@ -7,25 +7,26 @@
 
 ### DEFAULT:
 
-244
-1
-100
-Auto
-NAT
-Present
-Auto Detect
-Present
-Auto Detect
+244 
+1 
+100  
+Auto 
+NAT  
+Present   
+Auto Detect  
+Present  
+Auto Detect  
 
-(to change memory stats, machine has to be powered off)
+(to change memory stats, machine has to be powered off)  
 
-Click; I COPIED IT
+Click; I COPIED IT  
 
-OK, OK
+OK, OK  
 
-Android is booting... (if blackscreen occurs, increase memory at default page when VM is powered off)
+Android is booting... (**if a blackscreen occurs**, increase memory at default page when VM is powered off)  
 
-(once booted, release mouse with CTRL + ALT)
+(once booted, release mouse with CTRL + ALT)  
+
 
 -------------------------------------------
 
