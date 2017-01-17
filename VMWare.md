@@ -1,27 +1,27 @@
-# VMWare
+## VMWare
 
-1. -Open a virtual machine
-2. -Navigate to thumbdrive
-3. -Open folder
-4. -Android x86 5
+# How to open and run a virtual machine
+1. -Navigate to folder/thumbdrive with VM files
+2. -Find the virtual machine file with the OS that you want to run.
+3. -In this case, it is "Android x86 5"
 
-### DEFAULT:
+## Default Settings:
 
-244 
-1 
-100  
-Auto 
-NAT  
-Present   
-Auto Detect  
-Present  
-Auto Detect  
+`244` 
+`1` 
+`100`  
+`Auto` 
+`NAT`  
+`Present`   
+`Auto Detect`  
+`Present`  
+`Auto Detect`  
 
-(to change memory stats, machine has to be powered off)  
+**(to change memory stats, machine has to be powered off)  
 
-Click; I COPIED IT  
-
-OK, OK  
+4. Click on the "run" button
+5. Click; I COPIED IT  
+6. Followed by clicking on: OK, OK  
 
 Android is booting... (**if a blackscreen occurs**, increase memory at default page when VM is powered off)  
 
