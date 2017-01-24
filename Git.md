@@ -17,5 +17,6 @@
 
 `echo "hello" >> file_name.txt` - creates a new text file  
 
-
 `git config --system http.sslcainfo "C:\Users\owanless\AppData\Local\Programs\Git\mingw64\ssl\certs\ca-bundle.crt"` - sets the config to the specified location
+
+`rmdir /s /q itc-134` - deletes the specified folder
