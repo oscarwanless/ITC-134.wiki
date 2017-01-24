@@ -16,3 +16,5 @@
 `git | more` - allows you to scroll through text for readability
 
 `echo "hello" >> file_name.txt` - creates a new text file
+
+`git config --system http.sslcainfo "C:\Users\nbade\AppData\Local\Programs\Git\mingw64\ssl\certs\ca-bundle.crt"` - sets the config to the specified location
