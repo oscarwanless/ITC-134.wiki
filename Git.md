@@ -19,4 +19,4 @@
 
 `git config --system http.sslcainfo "C:\Users\owanless\AppData\Local\Programs\Git\mingw64\ssl\certs\ca-bundle.crt"` - sets the config to the specified location
 
-`rmdir /s /q itc-134` - deletes the specified folder
+`rmdir /s /q itc-134` - deletes working copy
