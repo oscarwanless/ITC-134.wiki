@@ -27,3 +27,6 @@ student   5257  0.1  0.6 411856 27408 ?        RNl  12:54   0:02 /usr/lib/gnome-
  |         |
  |         |---PID
  |---User 
+```
+
+processes
