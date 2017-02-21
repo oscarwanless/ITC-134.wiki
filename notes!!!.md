@@ -19,3 +19,11 @@ User: User permissions and restrictions
 PR: Priority (-20 to +20)
 
 NI: Nice value goes up, priority goes down.
+
+```
+student@mysql-debian:~$ ps aux | grep term
+student   5257  0.1  0.6 411856 27408 ?        RNl  12:54   0:02 /usr/lib/gnome-terminal/gnome-terminal-server
+ |         |
+ |         |
+ |         |---PID
+ |---User 
